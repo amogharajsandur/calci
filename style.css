@@ -53,16 +53,22 @@ body {
         gap: 1rem;
     }
 
-        input, .operand {
+        input {
             background-color: white;
             color: black;
             border: none;
-            padding: 0.5rem;
             border-radius: 20px;
             padding: 1rem;
+            outline: none;
         }
 
-        .operand {
+        #operand, #result, #equal {
             font-weight: bolder;
-            font-size: 2rem;
+            font-size: 1.5rem;
+        }
+
+        #operand, #result {
+            background-color: white;
+            border: 2px dashed black;
+            padding: 0.5rem;
         }
